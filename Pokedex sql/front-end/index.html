@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex Kanto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <h1>Pokédex Kanto</h1>
+
+    <form id="formPokemon">
+
+      <label>Nome do Pokémon</label>
+      <input type="text" id="nome" required>
+
+      <label>Número</label>
+      <input type="number" id="numero" required>
+
+      <label>Tipo</label>
+      <input type="text" id="tipo" required>
+
+      <label>Rota</label>
+      <input type="text" id="rota" required>
+
+      <button type="submit">
+        Cadastrar Pokémon
+      </button>
+
+    </form>
+
+    <p id="mensagem"></p>
+
+    <h2>Pokémons cadastrados</h2>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Nº</th>
+          <th>Nome</th>
+          <th>Tipo</th>
+          <th>Rota</th>
+          <th>Ações</th>        
+        </tr>
+      </thead>
+
+      <tbody id="listaPokemons"></tbody>
+
+    </table>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
